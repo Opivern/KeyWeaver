@@ -385,9 +385,9 @@ class PasswordGeneratorApp(QWidget):
         self.user_password_group_box = QGroupBox("密码强度检测")
 
         # 创建项目链接标签
-        self.github_link = QLabel('<a href="https://github.com/Hellohistory/OpenPrepTools">GitHub</a>')
+        self.github_link = QLabel('<a href="https://github.com/Opivern/KeyWeaver">GitHub</a>')
         self.github_link.setOpenExternalLinks(True)
-        self.gitee_link = QLabel('<a href="https://gitee.com/Hellohistory/OpenPrepTools">Gitee</a>')
+        self.gitee_link = QLabel('<a href="https://github.com/Opivern/Index">项目索引</a>')
         self.gitee_link.setOpenExternalLinks(True)
 
         # 布局设置
